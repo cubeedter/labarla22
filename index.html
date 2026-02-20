@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لا بيرلا | تجربة الشاطئ الفاخرة</title>
+    <meta name="description"
+        content="استمتع بالهدوء والرفاهية في شاطئ لا بيرلا. ملاذك الطبيعي حيث تلتقي الرمال الذهبية بمياه البحر الكريستالية.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Noto+Sans+Arabic:wght@300;400;500&family=El+Messiri:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">LA BAERLA</div>
+            <div class="preloader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="waves-container">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave"
+                        d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(51, 204, 255, 0.2)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(0, 102, 153, 0.1)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(51, 204, 255, 0.3)" />
+                </g>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="logo">LA BAERLA</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">عن الشاطئ</a></li>
+                <li><a href="#activities">الأنشطة</a></li>
+                <li><a href="#gallery">المعرض</a></li>
+                <li><a href="#location">الموقع</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-image-wrapper">
+            <img src="hero_beach_golden_hour_1771596794086.png" alt="شاطئ لا بيرلا وقت الغروب" class="hero-img">
+        </div>
+        <div class="hero-content">
+            <h1 class="reveal">حيث يغني البحر وتستريح الروح</h1>
+            <p class="reveal">اكتشف سحر الطبيعة في أرقى وجهة ساحلية</p>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>اكتشف المزيد</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="editorial-grid">
+                <div class="about-text reveal-left">
+                    <span class="subtitle">01 / الفلسفة</span>
+                    <h2>جوهر الطبيعة في لا بيرلا</h2>
+                    <p>في لا بيرلا، لا نقدم مجرد شاطئ، بل نقدم حالة من الذهول والهدوء. هنا، تتناغم أمواج البحر الهادئة
+                        مع رمالنا الذهبية الناعمة.</p>
+                    <p>بيئتنا صُممت لتكون ملاذاً من ضجيج العالم، حيث الصمت هو اللغة الوحيدة والراحة هي الهدف الأسمى.</p>
+                    <a href="#gallery" class="btn btn-outline">استكشف المعرض</a>
+                </div>
+                <div class="about-visual reveal-right">
+                    <div class="decorative-text">OCEAN</div>
+                    <div class="image-stack">
+                        <img src="about_ocean_drone_v2_1771596854149.png" alt="جو الشاطئ" class="img-main">
+                        <div class="img-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities & Experiences -->
+    <section id="activities" class="section bg-light">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">تجارب استثنائية</span>
+                <h2>استمتع بكل لحظة</h2>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card reveal-up">
+                    <div class="icon">🌊</div>
+                    <h3>رياضات مائية</h3>
+                    <p>انطلق في مغامرة هادئة فوق المياه الكريستالية مع قوارب الكاياك أو التجديف.</p>
+                </div>
+                <div class="activity-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="icon">🧘</div>
+                    <h3>يوغا وقت الفجر</h3>
+                    <p>ابدأ يومك بتوازن واتصال مع الطبيعة وسط صوت الأمواج ونسيم البحر العليل.</p>
+                </div>
+                <div class="activity-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="icon">🍽️</div>
+                    <h3>عشاء تحت النجوم</h3>
+                    <p>استمتع بتجربة طعام خاصة وفاخرة على رمال الشاطئ في أجواء رومانسية لا تُنسى.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>لقطات من الجنة</h2>
+            </div>
+            <div class="gallery-layout reveal">
+                <div class="gallery-item large">
+                    <img src="hero_beach_golden_hour_1771596794086.png" alt="منظر عام للشاطئ">
+                </div>
+                <div class="gallery-item">
+                    <img src="beach_gallery_1_1771596904270.png" alt="تفاصيل الرمال">
+                </div>
+                <div class="gallery-item">
+                    <img src="beach_gallery_2_1771596925383.png" alt="المياه الكريستالية">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Information -->
+    <section id="location" class="section bg-dark text-light">
+        <div class="container grid">
+            <div class="location-map reveal-left">
+                <!-- Simple placeholder for map visual -->
+                <div class="map-placeholder"
+                    style="background-image: url('beach_gallery_1_1771596904270.png'); background-size: cover; background-position: center;">
+                    <span>موقعنا الفريد على الساحل</span>
+                </div>
+            </div>
+            <div class="location-info reveal-right">
+                <span class="subtitle">تفضل بزيارتنا</span>
+                <h2>أين يقع الجمال؟</h2>
+                <ul class="contact-list">
+                    <li><strong>الموقع:</strong> الساحل الشمالي، طريق الجنة، الكيلو 102</li>
+                    <li><strong>ساعات العمل:</strong> يومياً من 8 صباحاً حتى غروب الشمس</li>
+                    <li><strong>للتواصل:</strong> +966 500 000 000</li>
+                </ul>
+                <div class="cta-group">
+                    <a href="#" class="btn btn-primary">احصل على الاتجاهات</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="cta" class="section footer-cta"
+        style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('beach_activities_luxury_v2_1771596881958.png') center/cover no-repeat;">
+        <div class="container center reveal-up">
+            <h2>هل أنت مستعد لرحلتك القادمة؟</h2>
+            <p>انضم إلينا في لا بيرلا وعش التجربة التي تستحقها.</p>
+            <a href="#location" class="btn btn-lg btn-accent">تفضل بزيارتنا الآن</a>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">LA BAERLA</div>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">X (Twitter)</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 لا بيرلا. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
